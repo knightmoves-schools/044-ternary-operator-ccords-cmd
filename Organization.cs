@@ -9,10 +9,6 @@ public class Organization{
    }
 
    public string LookUpBranding(bool includeYearEstablished){
-      if (includeYearEstablished){
-         return $"{Name} est. {YearEstablished}";
-      } else {
-         return Name;
-      }
+      return includeYearEstablished ? $"{Name} est. {YearEstablished}" : Name;
    }
 }
